@@ -1,0 +1,1 @@
+En esta lección se va a crear una página de recetas... luego veremos qué es exáctamente lo que voy a aprender, porque por el momento no tengo ni idea.
